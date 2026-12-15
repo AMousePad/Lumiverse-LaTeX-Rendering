@@ -8,5 +8,6 @@
   "description": "Renders LaTeX math in chat messages.",
   "permissions": ["chat_mutation"],
   "entry_backend": "dist/backend.js",
+  "entry_frontend": "dist/frontend.js",
   "minimum_lumiverse_version": "1.3.0"
 }
